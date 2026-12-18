@@ -1,0 +1,6 @@
+# app-ads.txt template for Delivery Empire: Parcel Tycoon
+# 1. In AdMob go to Apps > View all apps > app-ads.txt > "How to set up app-ads.txt" and copy YOUR line.
+# 2. Replace the line below with it. pub-0000000000000000 is a placeholder, not a real account.
+# 3. Upload this file to the ROOT of the developer website you list on Google Play,
+#    e.g. https://YOURNAME.github.io/app-ads.txt (not inside a sub-folder).
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
